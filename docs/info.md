@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+An 8-bit Ripple Carry Adder (RCA) adds two 8-bit binary numbers by chaining eight 1-bit full adders together, passing each stage's carry-out into the next stage's carry-in
 
 ## How to test
 
-Explain how to use your project
+Data is set in A and B, result should show in SUM output
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Nothing extra was used. 
